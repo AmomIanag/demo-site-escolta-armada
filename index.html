@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Barra de navegação -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo nav-logo-text">
+        Escolta Armada Demo
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link active">Início</a></li>
+        <li><a href="#empresa" class="nav-link">Empresa</a></li>
+        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+        <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+
+      <a href="#contato" class="btn-nav-cta">
+        <i class="fab fa-whatsapp"></i> Fale Conosco
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Menu overlay do mobile -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <!-- ilustração cinematográfica usando formas css/svg -->
+      <div class="hero-visual">
+        <div class="convoy-road"></div>
+        <div class="convoy-glow"></div>
+      </div>
+    </div>
+
+    <div class="hero-content container fade-in">
+      <p class="hero-eyebrow"><span class="dot-accent"></span> Proteção que te acompanha.</p>
+      <h1 class="hero-title">
+        ESCOLTA ARMADA<br/>
+        <span class="hero-accent">E SEGURANÇA</span>
+      </h1>
+      <p class="hero-subtitle">
+        Soluções completas em segurança para proteger o que é mais<br class="hide-mobile"/> importante para você e para o seu negócio.
+      </p>
+      <div class="hero-actions">
+        <a href="#servicos" class="btn btn-primary">
+          <i class="fas fa-shield-halved"></i> Nossos Serviços
+        </a>
+        <a href="#contato" class="btn btn-outline">
+          <i class="fas fa-envelope"></i> Fale Conosco
+        </a>
+      </div>
+    </div>
+
+    <!-- Indicador do Scroll -->
+    <div class="scroll-indicator">
+      <span class="scroll-line"></span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+
+    <!-- Elemento decorativo no canto -->
+    <div class="hero-corner-deco"></div>
+  </section>
+
+  <!-- Empresa -->
+  <section class="empresa" id="empresa">
+    <div class="container">
+      <div class="empresa-grid">
+
+        <!-- Left -->
+        <div class="empresa-left reveal">
+          <p class="section-tag">Empresa</p>
+          <h2 class="empresa-headline">
+            Segurança<br/>
+            com Confiança.<br/>
+            <span class="text-accent">Proteção com<br/>Excelência.</span>
+          </h2>
+          <div class="valores-grid">
+            <div class="valor-item">
+              <div class="valor-icon"><i class="fas fa-lightbulb"></i></div>
+              <span>Inovação</span>
+            </div>
+            <div class="valor-item">
+              <div class="valor-icon"><i class="fas fa-check-circle"></i></div>
+              <span>Integridade</span>
+            </div>
+            <div class="valor-item">
+              <div class="valor-icon"><i class="fas fa-star"></i></div>
+              <span>Excelência</span>
+            </div>
+            <div class="valor-item">
+              <div class="valor-icon"><i class="fas fa-handshake"></i></div>
+              <span>Confiança</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="empresa-right reveal reveal-delay">
+          <div class="empresa-watermark">
+            <svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M100 10L20 46v65c0 52.5 34 101.5 80 117 46-15.5 80-64.5 80-117V46L100 10z" stroke="#505827" stroke-width="3" fill="none" opacity="0.1"/>
+              <path d="M100 35L38 63v52c0 41 27 81 62 93.5 35-12.5 62-52.5 62-93.5V63L100 35z" stroke="#505827" stroke-width="2" fill="none" opacity="0.07"/>
+            </svg>
+          </div>
+          <div class="empresa-text">
+            <p>A Demo Escolta Armada é uma landing page fictícia desenvolvida para demonstrar uma interface moderna de uma empresa de segurança e escolta armada. O projeto foi criado com foco em design institucional, responsividade e experiência visual profissional.</p>
+            <p>Este projeto apresenta uma proposta visual para empresas do setor de segurança, utilizando seções institucionais, cards de serviços, indicadores e área de contato.</p>
+            <p>O objetivo desta versão é servir como demonstração de portfólio, sem representar dados comerciais, contatos ou operações reais.</p>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section class="servicos" id="servicos">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag centered">Nossos Serviços</p>
+        <h2 class="section-title">Soluções Inteligentes<br/><span class="text-accent">Para Sua Segurança</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="cards-grid">
+
+        <div class="service-card reveal">
+          <div class="card-image">
+            <img src="img/sascar.png" alt="SASCAR" class="card-photo" />
+            <div class="card-glow"></div>
+          </div>
+          <div class="card-body">
+            <div class="card-icon-wrap">
+              <i class="fas fa-shield-halved"></i>
+            </div>
+            <h3 class="card-title">SASCAR</h3>
+            <p class="card-desc">Exemplo de card para serviço de rastreamento veicular, destacando monitoramento, controle de rotas e apoio à gestão de risco em operações de transporte.</p>
+            <div class="card-footer-line"></div>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay">
+          <div class="card-image">
+            <img src="img/agentes.png" alt="Agentes" class="card-photo agentes-photo" />
+            <div class="card-glow"></div>
+          </div>
+          <div class="card-body">
+            <div class="card-icon-wrap">
+              <i class="fas fa-user-shield"></i>
+            </div>
+            <h3 class="card-title">AGENTES</h3>
+            <p class="card-desc">Exemplo de apresentação para equipe operacional especializada, com foco em postura profissional, preparo técnico e suporte em operações de segurança.</p>
+            <div class="card-footer-line"></div>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2">
+          <div class="card-image">
+            <img src="img/escolta.png" alt="Escolta Armada" class="card-photo" />
+            <div class="card-glow"></div>
+          </div>
+          <div class="card-body">
+            <div class="card-icon-wrap">
+              <i class="fas fa-car-side"></i>
+            </div>
+            <h3 class="card-title">ESCOLTA ARMADA</h3>
+            <p class="card-desc">Exemplo de serviço de escolta para transporte e logística, apresentando uma comunicação visual clara para operações que exigem proteção, acompanhamento e planejamento.</p>
+            <div class="card-footer-line"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="diff-panel reveal">
+        <div class="diff-left">
+          <div class="diff-icon-wrap">
+            <i class="fas fa-thumbs-up"></i>
+          </div>
+          <p>Utilizamos tanto o sistema de rastreamento do veículo quanto grupos de WhatsApp dedicados para garantir uma comunicação eficiente e transparente durante todo o processo.</p>
+        </div>
+        <div class="diff-divider"></div>
+        <div class="diff-right">
+          <p>
+            Nesta versão demonstrativa, a interface apresenta uma solução institucional para o setor de segurança, destacando
+            <span class="text-accent-strong">serviços, diferenciais e canais de contato</span>
+            de forma moderna, responsiva e profissional.
+          </p>
+        </div>
+      </div>
+
+      <!-- Stats row -->
+      <div class="stats-row reveal">
+        <div class="stat-item">
+          <span class="stat-num" data-target="2000">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Cargas escoltadas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">Taxa de sucesso</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="24">0</span><span class="stat-plus">/7</span>
+          <span class="stat-label">Disponibilidade</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="20">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Agentes certificados</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="contato" id="contato">
+    <div class="contato-overlay"></div>
+    <div class="container">
+      <div class="contato-content reveal">
+        <h2 class="contato-title">Entre em <span class="text-accent">Contato!</span></h2>
+        <p class="contato-sub">Entre em contato diretamente com a nossa equipe. Estamos prontos para atendê-lo.</p>
+
+        <div class="contato-grid">
+          <div class="contato-col">
+            <p class="contato-col-label">Comercial Demo:</p>
+            <a href="mailto:contato@empresa-demo.com" class="btn btn-contact">
+              <i class="fas fa-envelope"></i> contato@empresa-demo.com
+            </a>
+          </div>
+          <div class="contato-col">
+            <p class="contato-col-label">Acesse nosso site:</p>
+            <a href="#" class="btn btn-contact-outline">
+              <i class="fas fa-globe"></i> www.empresa-demo.com
+            </a>
+          </div>
+          <div class="contato-col">
+            <p class="contato-col-label">Financeiro:</p>
+            <a href="mailto:financeiro@empresa-demo.com" class="btn btn-contact-outline">
+              <i class="fas fa-envelope"></i> financeiro@empresa-demo.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer-line"></div>
+    <div class="container footer-inner">
+<div class="footer-info footer-info-center">
+  <p class="footer-company">Escolta Armada Demo</p>
+  <p class="footer-reg">Projeto demonstrativo para portfólio</p>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
