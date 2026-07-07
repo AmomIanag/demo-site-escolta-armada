@@ -5,6 +5,11 @@ Landing page demonstrativa desenvolvida para portfólio.
 Este projeto é uma versão fictícia/demo baseada em uma interface institucional para uma empresa de segurança e escolta armada.  
 Os contatos, domínio, e-mails e dados comerciais foram alterados para fins de demonstração.
 
+##  Acesse o projeto
+
+- Demo online: https://demo-escolta.netlify.app/
+- Repositório: https://github.com/AmomIanag/demo-site-escolta-armada
+
 ## Tecnologias utilizadas
 
 - HTML5
@@ -21,8 +26,3 @@ Os contatos, domínio, e-mails e dados comerciais foram alterados para fins de d
 - Cards de serviços
 - Seção de contato
 - Indicadores animados
-
-##  Acesse o projeto
-
-- Demo online: https://demo-escolta.netlify.app/
-- Repositório: https://github.com/AmomIanag/demo-site-escolta-armada
